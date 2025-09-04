@@ -3,3 +3,4 @@ lhm_theme_css:
   output: ckanext-lhm/%(version)s-theme.css
   contents:
     - css/theme_lhm.css
+    - css/marker.css
